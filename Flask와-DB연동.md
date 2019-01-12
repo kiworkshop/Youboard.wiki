@@ -21,8 +21,8 @@
 
 * [참고 youtube tutorial](https://www.youtube.com/watch?v=rGER0KDdJqI&index=3&list=PLXmMXHVSvS-Db9KK1LA7lifcyZm4c-rwj) 
 
-  - flask.ext.pymongo대신에 [Flask-PyMongo document](https://flask-pymongo.readthedocs.io/en/latest/) 를 import해야합니다.
+  - flask.ext.pymongo대신에 [Flask-PyMongo](https://flask-pymongo.readthedocs.io/en/latest/) 를 import해야합니다.
 
-  - mongoDB서버는?! 
+  - mongoDB서버는?! _-- 고민해봐야합니다..!!(TODO) _
 
 
